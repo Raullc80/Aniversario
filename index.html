@@ -1,0 +1,58 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nuestro primer año</title>
+<meta name="claude:search" content="Álbum de aniversario de pareja en español, con fotos tipo polaroid y una carta que se abre con un botón. Fondo granate y detalles amarillos.">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Karla:wght@400;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--wine:#6e1f30;--paper:#fffdf8;--ink:#2b1217;--sun:#f6d32d;--cream:#fbeee6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--wine:#3d101b}}
+*{box-sizing:border-box}body{margin:0;background:var(--wine);color:var(--cream);font:1.05rem/1.6 Karla,sans-serif}
+main{max-width:960px;margin:auto;padding:24px 20px 64px}
+h1,h2{font-family:Gloock,serif;font-weight:400;line-height:1.05;text-align:center}
+h1{font-size:clamp(2.8rem,13vw,6rem);margin:32px 0 8px}h2{font-size:2rem;margin:72px 0 24px}
+p{text-align:center;max-width:32em;margin:0 auto 20px}
+figure{margin:0;background:var(--paper);color:var(--ink);padding:10px 10px 6px;box-shadow:0 12px 24px #0005;transform:rotate(-1.5deg)}
+figure:nth-child(even){transform:rotate(1.8deg)}
+img{display:block;width:100%;height:auto}figcaption{font:600 1.45rem Caveat,cursive;text-align:center;padding-top:4px}
+.hero{max-width:420px;margin:28px auto}
+.grid{columns:2 260px;column-gap:24px}.grid figure{break-inside:avoid;margin-bottom:28px}
+.end{max-width:420px;margin:0 auto 32px}
+button{display:block;margin:auto;background:var(--sun);color:#2b1217;border:0;border-radius:40px;padding:14px 28px;font:600 1.1rem Karla,sans-serif;cursor:pointer}
+button:focus-visible{outline:3px solid var(--paper);outline-offset:3px}
+#carta{background:var(--paper);color:var(--ink);padding:28px 20px;margin:24px auto 0;max-width:520px}#carta[hidden]{display:none}
+
+#cover{position:fixed;inset:0;z-index:20;background:var(--wine);display:grid;place-content:center;justify-items:center;gap:20px;padding:24px;text-align:center;transition:opacity .8s,visibility .8s}
+#cover.off{opacity:0;visibility:hidden}#cover h2{margin:0}
+.heart{font-size:6rem;background:none;color:var(--sun);padding:0;animation:beat 1.2s infinite}
+@keyframes beat{15%{transform:scale(1.18)}30%{transform:scale(1)}}
+.petal{position:fixed;top:-30px;z-index:25;pointer-events:none;color:var(--sun);animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+.stats{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 36px;margin:40px 0;text-align:center}
+.stats b{display:block;font:2.6rem Gloock,serif;color:var(--sun)}
+figure{cursor:zoom-in;transition:transform .3s}figure:hover{transform:scale(1.03)}
+dialog{border:0;padding:0;background:none;max-width:94vw}dialog::backdrop{background:#000d}dialog img{max-height:85vh;width:auto;max-width:94vw}
+.reasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.reasons button,.coupons button{width:100%;border-radius:12px;min-height:110px;font-size:1rem;padding:14px}
+.reasons button{background:var(--paper)}.coupons{display:grid;gap:12px;max-width:420px;margin:auto}
+.coupons button{min-height:0;border:3px dashed #2b1217}.coupons button.used{opacity:.55;text-decoration:line-through}
+#ask{text-align:center;min-height:240px}#ask div{display:flex;justify-content:center;gap:16px}#ask button{margin:0}#no{transition:transform .2s}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.petal{display:none}}
+</style></head><body><div id="cover"><h2>Tengo algo para ti</h2><button class="heart" id="open" aria-label="Abrir tu sorpresa">♥</button><p>Toca el corazón</p></div><dialog aria-label="Foto ampliada"><img alt=""></dialog><main>
+<h1>Un año contigo</h1><p>365 días, muchas fotos en el espejo y ni una sola que quiera borrar.</p>
+<figure class="hero"><img src="flores.jpg" alt="Posando juntos, ella con flores amarillas" loading="lazy"><figcaption>Mi casualidad más bonita</figcaption></figure>
+<div class="stats"><div><b data-n="12">12</b>meses</div><div><b data-n="365">365</b>días</div><div><b data-n="8760">8.760</b>horas amándote</div></div><h2>Nuestro sitio favorito</h2><div class="grid"><figure class=""><img src="abrazo.jpg" alt="Abrazados frente al espejo" loading="lazy"><figcaption>Mi lugar es a tu lado</figcaption></figure><figure class=""><img src="lengua.jpg" alt="Ella saca la lengua en el espejo" loading="lazy"><figcaption>Me tienes loco por ti</figcaption></figure><figure class=""><img src="beso.jpg" alt="Beso frente al espejo" loading="lazy"><figcaption>Aquí se para el tiempo</figcaption></figure><figure class=""><img src="marron.jpg" alt="Beso en la mejilla" loading="lazy"><figcaption>Nunca me canso de ti</figcaption></figure><figure class=""><img src="sudadera.jpg" alt="Abrazo por la espalda" loading="lazy"><figcaption>Contigo, siempre cerquita</figcaption></figure><figure class=""><img src="ascensor.jpg" alt="Juntos en el ascensor" loading="lazy"><figcaption>Subiendo juntos</figcaption></figure><figure class=""><img src="seleccion.jpg" alt="Con camisetas de España a juego" loading="lazy"><figcaption>Mi mejor fichaje</figcaption></figure></div>
+<h2>Cuando nos disfrazamos</h2><div class="grid"><figure class=""><img src="joker1.jpg" alt="Selfie disfrazados" loading="lazy"><figcaption>Locura compartida</figcaption></figure><figure class=""><img src="joker2.jpg" alt="Disfrazados frente al espejo" loading="lazy"><figcaption>El mejor dúo de la noche</figcaption></figure></div>
+<h2>Cosas que me encantan de ti</h2><p>Toca cada tarjeta.</p><div class="reasons"><button data-r="Tu sonrisa">Razón 1</button><button data-r="Cómo me miras">Razón 2</button><button data-r="Cómo me abrazas">Razón 3</button><button data-r="Que te disfraces conmigo">Razón 4</button><button data-r="Lo bien que me conoces">Razón 5</button><button data-r="Que contigo soy yo">Razón 6</button></div><h2>Tus vales de regalo</h2><p>Tócalo cuando quieras canjearlo y enséñamelo.</p><div class="coupons"><button>Vale por una cena donde tú elijas</button><button>Vale por un masaje sin prisas</button><button>Vale por una tarde de peli y manta</button><button>Vale por tener la razón una vez</button></div><h2>Y lo que nos queda por andar</h2>
+<figure class="end"><img src="paseo.jpg" alt="Caminando juntos por la calle, en blanco y negro" loading="lazy"><figcaption>Donde sea, pero contigo</figcaption></figure>
+<h2>Una carta para ti</h2>
+<div id="carta"><p>Mi amor:</p><p>Hoy hacemos un año, y he intentado resumir en una carta todo lo que significas para mí. Aviso: no cabe.</p><p>Contigo he aprendido que la felicidad casi nunca son grandes planes. Es un selfie en el espejo, un paseo de la mano, disfrazarnos juntos o un abrazo que no quiero soltar.</p><p>Gracias por cuidarme, por aguantar mis tonterías y por hacer las tuyas conmigo. Gracias por estar en los días buenos y también en los que no lo son tanto.</p><p>No sé todo lo que nos espera, pero sí sé con quién quiero vivirlo. Te elegiría otra vez, hoy y todos los días.</p><p>Feliz primer aniversario amor. Te amo muchísimo.</p></div>
+<section id="ask"><h2>¿Otro año conmigo?</h2><div><button id="yes">Sí</button><button id="no">No</button></div><p id="ans" aria-live="polite"></p></section></main><script>
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+function rain(n){for(let i=0;i<n;i++){const s=document.createElement('span');s.className='petal';s.textContent=i%2?'♥':'✿';s.style.cssText=`left:${Math.random()*95}vw;font-size:${14+Math.random()*20}px;animation-duration:${3+Math.random()*4}s;animation-delay:${Math.random()*2}s`;document.body.append(s);setTimeout(()=>s.remove(),9500)}}
+$('#open').onclick=()=>{$('#cover').classList.add('off');rain(45)};
+const d=$('dialog');$$('figure').forEach(f=>{f.tabIndex=0;const o=()=>{const i=f.querySelector('img');d.firstElementChild.src=i.src;d.firstElementChild.alt=i.alt;d.showModal()};f.onclick=o;f.onkeydown=e=>{if(e.key==='Enter')o()}});d.onclick=()=>d.close();
+$$('[data-r]').forEach(x=>x.onclick=()=>{x.textContent=x.dataset.r;x.style.background='var(--sun)'});
+$$('.coupons button').forEach(x=>x.onclick=()=>x.classList.toggle('used'));
+let k=0;const no=$('#no'),run=()=>{k++;no.style.transform=`translate(${(Math.random()-.5)*160}px,${30+Math.random()*60}px)`;if(k>4){no.hidden=true;$('#ans').textContent='El «no» se ha rendido.'}};
+no.onpointerenter=e=>{if(e.pointerType==='mouse')run()};no.onclick=run;
+$('#yes').onclick=()=>{rain(80);$('#ans').textContent='¡Sabía que dirías que sí! Te amo muchísimo.'};
+</script></body></html>
